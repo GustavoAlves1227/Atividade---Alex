@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Missão Aprovar — sua preparação para o ENEM em um só lugar.">
+  <title>Missão Aprovar | Sua jornada até a aprovação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" data-page="inicio">
+        <span class="brand-mark">M<span>+</span></span>
+        <span><strong>missão</strong><b>aprovar</b></span>
+      </a>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav class="nav-menu">
+        <a class="nav-link active" href="#inicio" data-page="inicio"><span>⌂</span> Visão geral</a>
+        <a class="nav-link" href="#redacao" data-page="redacao"><span>✎</span> Laboratório de redação</a>
+        <a class="nav-link" href="#temas" data-page="temas"><span>◎</span> Temas e repertórios</a>
+        <a class="nav-link" href="#questoes" data-page="questoes"><span>▤</span> Banco de questões</a>
+        <a class="nav-link" href="#aulas" data-page="aulas"><span>▷</span> Videoaulas</a>
+        <a class="nav-link" href="#plano" data-page="plano"><span>☷</span> Plano de estudos</a>
+        <a class="nav-link" href="#desempenho" data-page="desempenho"><span>↗</span> Meu desempenho</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div>
+          <strong>Um passo de cada vez!</strong>
+          <p>A constância de hoje constrói a aprovação de amanhã.</p>
+        </div>
+        <div class="profile-mini"><div class="avatar">E</div><div><strong>Estudante</strong><small>Minha jornada ENEM</small></div><span>⌄</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button>
+        <div class="breadcrumb">Minha preparação <span>/</span> <strong id="pageCrumb">Visão geral</strong></div>
+        <div class="top-actions"><span class="today" id="todayLabel"></span><button class="icon-button" title="Notificações">♧</button><div class="avatar small">E</div></div>
+      </header>
+
+      <section class="page active" id="page-inicio">
+        <div class="welcome-row">
+          <div><div class="eyebrow"><span class="live-dot"></span> SUA JORNADA COMEÇA AQUI</div><h1>Olá, estudante! <span>✦</span></h1><p>Prepare-se com foco, estratégia e constância. Seu futuro começa nos estudos de hoje.</p></div>
+          <div class="streak"><span>🔥</span><div><strong id="streakValue">1 dia</strong><small>de dedicação</small></div></div>
+        </div>
+        <div class="hero-banner">
+          <div class="hero-content"><span class="hero-tag">MISSÃO ENEM</span><h2>Seu próximo destino:<br><em>a aprovação.</em></h2><p>Organize sua rotina, pratique redação e acompanhe sua evolução em um só lugar.</p><button class="btn btn-light" data-go="plano">Ver meu plano <span>→</span></button></div>
+          <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-star">✦</div><div class="hero-book">📚</div><div class="hero-cap">🎓</div><div class="hero-note">FOCO<br>NO ENEM</div></div>
+        </div>
+        <div class="section-heading"><div><h2>Seu resumo de estudos</h2><p>Acompanhe seu ritmo de preparação.</p></div><span class="muted-pill">Este dispositivo</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Horas estudadas</span><span class="stat-icon purple">◷</span></div><strong id="hoursStat">0h</strong><small>Tempo registrado no plano</small><div class="mini-progress"><i style="width:0%" id="hoursProgress"></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Questões respondidas</span><span class="stat-icon blue">▤</span></div><strong id="questionsStat">0</strong><small id="accuracyStat">Comece a praticar</small><div class="mini-progress"><i style="width:0%" id="questionProgress"></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Redações praticadas</span><span class="stat-icon orange">✎</span></div><strong id="essaysStat">0</strong><small>Textos salvos no laboratório</small><div class="mini-progress"><i style="width:0%" id="essayProgress"></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Tarefas concluídas</span><span class="stat-icon green">✓</span></div><strong id="tasksStat">0%</strong><small>Do seu plano de estudos</small><div class="mini-progress"><i style="width:0%" id="taskProgress"></i></div></article>
+        </div>
+        <div class="dashboard-grid">
+          <div class="panel"><div class="panel-heading"><div><h3>Continue de onde parou</h3><p>Escolha uma atividade para começar.</p></div></div>
+            <div class="continue-list">
+              <button class="continue-item" data-go="redacao"><span class="continue-icon pink">✎</span><span><b>Praticar redação</b><small>Treine sua escrita para o ENEM</small></span><span class="arrow">→</span></button>
+              <button class="continue-item" data-go="questoes"><span class="continue-icon blue">▤</span><span><b>Resolver questões</b><small>Teste seus conhecimentos</small></span><span class="arrow">→</span></button>
+              <button class="continue-item" data-go="temas"><span class="continue-icon yellow">◎</span><span><b>Explorar temas</b><small>Amplie seu repertório sociocultural</small></span><span class="arrow">→</span></button>
+            </div>
+          </div>
+          <div class="panel quote-panel"><div class="quote-mark">“</div><p>A educação é a arma mais poderosa que você pode usar para mudar o mundo.</p><small>— Nelson Mandela</small><div class="quote-decoration">✦</div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-redacao">
+        <div class="page-title"><div class="eyebrow">ESCREVA, REVISE, EVOLUA</div><h1>Laboratório de redação</h1><p>Pratique a estrutura dissertativo-argumentativa e acompanhe sua evolução.</p></div>
+        <div class="two-column">
+          <div class="panel essay-panel">
+            <div class="panel-heading"><div><h3>Minha redação</h3><p>Escolha um tema e escreva seu texto.</p></div><span class="soft-tag">Treino ENEM</span></div>
+            <label class="field-label" for="essayTheme">Tema da redação</label>
+            <select id="essayTheme" class="field"><option value="">Escolha um tema para praticar</option></select>
+            <label class="field-label" for="essayText">Seu texto</label>
+            <textarea id="essayText" class="essay-editor" placeholder="Comece sua redação aqui... Lembre-se de apresentar uma tese, desenvolver seus argumentos e elaborar uma proposta de intervenção."></textarea>
+            <div class="editor-footer"><span id="wordCount">0 palavras</span><span>Recomendação: até 30 linhas</span></div>
+            <div class="essay-actions"><button class="btn btn-outline" id="saveEssay">Salvar rascunho</button><button class="btn btn-primary" id="correctEssay">Analisar redação <span>→</span></button></div>
+            <div class="upload-box"><div class="upload-symbol">▧</div><div><b>Escreveu no papel?</b><p>Envie uma foto da sua redação para guardar junto ao seu histórico.</p><label class="upload-button" for="essayPhoto">Selecionar foto</label><input type="file" id="essayPhoto" accept="image/*" hidden></div><div id="photoPreview" class="photo-preview"></div></div>
+          </div>
+          <div class="panel feedback-panel"><div class="panel-heading"><div><h3>Análise por competências</h3><p>Prévia de avaliação para orientar seus estudos.</p></div></div><div id="essayFeedback" class="empty-feedback"><div class="empty-illustration">✍️</div><b>Sua análise aparecerá aqui</b><p>Escreva seu texto e clique em “Analisar redação” para receber observações iniciais.</p></div></div>
+        </div>
+        <div class="panel history-panel"><div class="panel-heading"><div><h3>Meu histórico de redações</h3><p>Seus textos salvos neste dispositivo.</p></div></div><div id="essayHistory" class="history-list"><div class="empty-state">Você ainda não salvou nenhuma redação.</div></div></div>
+      </section>
+
+      <section class="page" id="page-temas">
+        <div class="page-title"><div class="eyebrow">ATUALIDADES E REPERTÓRIO</div><h1>Temas e repertórios</h1><p>Estude assuntos relevantes e prepare argumentos para diferentes propostas.</p></div>
+        <div class="notice"><span>✦</span><div><b>Importante:</b> os temas abaixo são sugestões de estudo, não previsões garantidas do tema da próxima prova.</div></div>
+        <div class="filter-row"><input id="themeSearch" class="field search-field" placeholder="⌕  Buscar tema ou assunto..."><select id="themeCategory" class="field compact-field"><option value="todos">Todas as áreas</option><option value="Sociedade">Sociedade</option><option value="Tecnologia">Tecnologia</option><option value="Meio ambiente">Meio ambiente</option><option value="Educação">Educação</option><option value="Saúde">Saúde</option></select></div>
+        <div class="theme-grid" id="themeGrid"></div>
+      </section>
+
+      <section class="page" id="page-questoes">
+        <div class="page-title"><div class="eyebrow">PRATIQUE E APRENDA</div><h1>Banco de questões</h1><p>Resolva questões no estilo ENEM e entenda o raciocínio por trás das respostas.</p></div>
+        <div class="question-toolbar"><div class="filter-row"><select id="subjectFilter" class="field compact-field"><option value="Todas">Todas as áreas</option><option>Linguagens</option><option>Ciências Humanas</option><option>Ciências da Natureza</option><option>Matemática</option></select><select id="difficultyFilter" class="field compact-field"><option value="Todas">Todas as dificuldades</option><option>Fácil</option><option>Média</option><option>Difícil</option></select></div><span class="soft-tag" id="questionCounter">Questão 1</span></div>
+        <div class="panel question-panel" id="questionContainer"></div>
+        <div class="question-bottom"><button class="btn btn-outline" id="prevQuestion">← Anterior</button><span id="questionPosition">1 de 1</span><button class="btn btn-primary" id="nextQuestion">Próxima questão →</button></div>
+        <div class="panel answer-summary"><div><b>Seu desempenho</b><p id="quizSummary">Você ainda não respondeu questões.</p></div><div class="summary-number" id="quizScore">0%</div></div>
+      </section>
+
+      <section class="page" id="page-aulas">
+        <div class="page-title"><div class="eyebrow">APRENDA COM QUEM ENSINA</div><h1>Central de videoaulas</h1><p>Encontre conteúdos para revisar os principais assuntos do ENEM.</p></div>
+        <div class="notice"><span>▷</span><div>Os vídeos são sugestões de busca no YouTube. Ao abrir uma aula, você será direcionado à plataforma do criador do conteúdo.</div></div>
+        <div class="filter-row"><select id="lessonFilter" class="field compact-field"><option value="Todas">Todas as disciplinas</option><option>Redação</option><option>Matemática</option><option>Linguagens</option><option>Ciências Humanas</option><option>Ciências da Natureza</option></select></div>
+        <div class="lesson-grid" id="lessonGrid"></div>
+      </section>
+
+      <section class="page" id="page-plano">
+        <div class="page-title"><div class="eyebrow">ROTINA E CONSTÂNCIA</div><h1>Meu plano de estudos</h1><p>Defina pequenas metas e transforme seus estudos em hábito.</p></div>
+        <div class="plan-layout">
+          <div class="panel add-task-panel"><div class="panel-heading"><div><h3>Adicionar atividade</h3><p>Organize o que você precisa estudar.</p></div></div>
+            <form id="taskForm"><label class="field-label" for="taskName">O que você vai estudar?</label><input id="taskName" class="field" placeholder="Ex.: Revisar funções matemáticas" required><div class="form-row"><div><label class="field-label" for="taskSubject">Disciplina</label><select id="taskSubject" class="field"><option>Matemática</option><option>Linguagens</option><option>Ciências Humanas</option><option>Ciências da Natureza</option><option>Redação</option><option>Revisão</option></select></div><div><label class="field-label" for="taskMinutes">Duração (min)</label><input id="taskMinutes" class="field" type="number" min="5" max="600" value="60" required></div></div><button class="btn btn-primary full-btn" type="submit">+ Adicionar ao plano</button></form>
+          </div>
+          <div class="panel plan-summary"><div class="panel-heading"><div><h3>Resumo da rotina</h3><p>Seu progresso por aqui.</p></div></div><div class="plan-big-number" id="planPercent">0%</div><p>das atividades concluídas</p><div class="large-progress"><i id="planProgressBar"></i></div><div class="summary-line"><span>Atividades concluídas</span><b id="completedTasks">0</b></div><div class="summary-line"><span>Tempo planejado</span><b id="plannedTime">0 min</b></div><div class="summary-line"><span>Tempo concluído</span><b id="doneTime">0 min</b></div></div>
+        </div>
+        <div class="panel task-panel"><div class="panel-heading"><div><h3>Minhas atividades</h3><p>Marque como concluído quando terminar.</p></div><button class="text-button" id="clearCompleted">Limpar concluídas</button></div><div id="taskList" class="task-list"><div class="empty-state">Seu plano está vazio. Adicione sua primeira atividade!</div></div></div>
+      </section>
+
+      <section class="page" id="page-desempenho">
+        <div class="page-title"><div class="eyebrow">CADA ESFORÇO CONTA</div><h1>Meu desempenho</h1><p>Veja como está sua preparação e identifique o que precisa de mais atenção.</p></div>
+        <div class="stats-grid performance-stats"><article class="stat-card"><div class="stat-top"><span>Questões respondidas</span><span class="stat-icon blue">▤</span></div><strong id="perfQuestions">0</strong><small>Total de tentativas</small></article><article class="stat-card"><div class="stat-top"><span>Taxa de acertos</span><span class="stat-icon green">✓</span></div><strong id="perfAccuracy">0%</strong><small>Nas questões respondidas</small></article><article class="stat-card"><div class="stat-top"><span>Redações salvas</span><span class="stat-icon orange">✎</span></div><strong id="perfEssays">0</strong><small>Histórico de produção textual</small></article><article class="stat-card"><div class="stat-top"><span>Horas registradas</span><span class="stat-icon purple">◷</span></div><strong id="perfHours">0h</strong><small>Atividades concluídas</small></article></div>
+        <div class="panel"><div class="panel-heading"><div><h3>Desempenho por área</h3><p>Acertos registrados nas questões deste aplicativo.</p></div></div><div id="areaPerformance" class="area-performance"></div></div>
+        <p class="disclaimer">Seus dados ficam salvos somente neste navegador. As estatísticas não representam uma nota TRI oficial do ENEM.</p>
+      </section>
+      <footer class="footer">© 2026 Missão Aprovar · Sua jornada, seu ritmo, sua aprovação. <span>Feito para estudar com propósito.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
